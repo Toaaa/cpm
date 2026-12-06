@@ -108,7 +108,7 @@ private struct InvoicePDFDragModifier: ViewModifier {
         // `.id` gibt der AppKit-Fläche eine feste Identität, damit SwiftUI
         // sie nicht zwischen Zeilen wiederverwendet (sonst könnte die
         // Rechnung der Nachbarzeile herauskommen – siehe die Begründung in
-        // `Media /MediaFileTileView.swift`).
+        // `Media/MediaFileTileView.swift`).
         let withAnchor = content.background(
             FileDragAnchor(fileURL: { InvoicePDFDrag.pdfFileURL(for: invoice) })
                 .id(invoice.id)
